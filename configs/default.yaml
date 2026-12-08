@@ -1,0 +1,13 @@
+# Stage 0 defaults. Paths are relative to the repository root.
+seed: 42
+project_name: GraphGuard
+device: auto
+paths:
+  data_raw: data/raw
+  data_interim: data/interim
+  data_processed: data/processed
+  artifacts_models: artifacts/models
+  artifacts_predictions: artifacts/predictions
+  artifacts_logs: artifacts/logs
+  reports_figures: reports/figures
+  reports_tables: reports/tables

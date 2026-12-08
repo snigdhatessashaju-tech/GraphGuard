@@ -1,0 +1,14 @@
+# Readable direct dependencies for GraphGuard.
+# Exact installed versions are recorded in requirements-lock.txt.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+torch
+torch_geometric
+streamlit
+pytest
+networkx
+joblib
+pyyaml

@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GraphGuard data and generated artefacts
+.DS_Store
+data/raw/
+data/interim/
+data/processed/
+artifacts/models/
+artifacts/predictions/
+artifacts/logs/
