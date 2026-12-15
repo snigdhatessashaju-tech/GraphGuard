@@ -1,0 +1,31 @@
+{
+  "citation": "Weber, M., Domeniconi, G., Chen, J., Weidele, D. K. I., Bellei, C., Robinson, T., and Leiserson, C. E. (2019). Anti-Money Laundering in Bitcoin: Experimenting with Graph Convolutional Networks for Financial Forensics. KDD Workshop on Anomaly Detection in Finance.",
+  "dataset": "Elliptic Bitcoin Transaction Dataset",
+  "download_note": "CSV zip files were fetched from the PyTorch Geometric public dataset host, which is the URL hardcoded by EllipticBitcoinDataset. The Kaggle page is the publisher description used for the licence and feature notes.",
+  "download_url": "https://data.pyg.org/datasets/elliptic",
+  "downloaded_at_utc": "2026-12-15T10:48:54+00:00",
+  "files": {
+    "elliptic_txs_classes.csv": {
+      "bytes": 3305144,
+      "path": "data/raw/elliptic_txs_classes.csv",
+      "sha256": "93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493",
+      "status": "downloaded"
+    },
+    "elliptic_txs_edgelist.csv": {
+      "bytes": 4470584,
+      "path": "data/raw/elliptic_txs_edgelist.csv",
+      "sha256": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e",
+      "status": "downloaded"
+    },
+    "elliptic_txs_features.csv": {
+      "bytes": 689683771,
+      "path": "data/raw/elliptic_txs_features.csv",
+      "sha256": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0",
+      "status": "downloaded"
+    }
+  },
+  "licence": "CC BY-NC-ND 4.0",
+  "licence_note": "The publisher page states CC BY-NC-ND 4.0. Raw files stay in data/raw and must not be committed or redistributed.",
+  "paper_url": "https://arxiv.org/abs/1908.02591",
+  "publisher_page": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set"
+}

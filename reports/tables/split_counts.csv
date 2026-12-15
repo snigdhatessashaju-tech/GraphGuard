@@ -1,0 +1,5 @@
+split,time_min,time_max,n_nodes,illicit,licit,unknown,labelled
+dev_train,1,27,114876,2457,22466,89953,24923
+validation,28,34,21389,1005,3966,16418,4971
+final_train,1,34,136265,3462,26432,106371,29894
+test,35,49,67504,1083,15587,50834,16670

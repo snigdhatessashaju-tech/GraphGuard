@@ -12,3 +12,4 @@ pytest
 networkx
 joblib
 pyyaml
+certifi

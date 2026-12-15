@@ -1,0 +1,45 @@
+{
+  "cross_time": {
+    "n_cross_time_edges": 0,
+    "n_edges_missing_time": 0,
+    "n_same_time_edges": 234355
+  },
+  "degrees": {
+    "in_degree": {
+      "max": 284,
+      "mean": 1.1501013402431184,
+      "min": 0,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p99": 9.0
+    },
+    "n_isolated_nodes": 0,
+    "out_degree": {
+      "max": 472,
+      "mean": 1.1501013402431184,
+      "min": 0,
+      "p50": 1.0,
+      "p90": 2.0,
+      "p99": 5.0
+    },
+    "total_degree": {
+      "max": 473,
+      "mean": 2.3002026804862368,
+      "min": 1,
+      "p50": 2.0,
+      "p90": 3.0,
+      "p99": 13.0
+    }
+  },
+  "edges": {
+    "n_duplicate_directed_edges": 0,
+    "n_edges": 234355,
+    "n_edges_missing_source": 0,
+    "n_edges_missing_target": 0,
+    "n_self_loops": 0,
+    "n_unique_directed_edges": 234355,
+    "n_unresolved_edges": 0
+  },
+  "message_passing_decision": "The dataset description says each time step is a connected component of transactions and that no edges connect different time steps. This edge list has 0 cross-time edges, so that claim holds for the downloaded file. Tabular baselines do not use edges. When a graph model is added, the stored direction will be preserved and any symmetrised message-passing graph will be labelled as a separate choice. Edges are not deduplicated here; duplicate and self-loop counts are reported instead.",
+  "n_nodes": 203769
+}

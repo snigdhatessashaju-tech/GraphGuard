@@ -1,0 +1,67 @@
+{
+  "class_counts": {
+    "illicit": 4545,
+    "licit": 42019,
+    "unknown": 157205
+  },
+  "columns_with_missing": [],
+  "constant_column_note": "Full-table constant columns are descriptive only. Preprocessing drops constant columns using the training rows of the current fit, not this list.",
+  "constant_columns_full_table_head": [],
+  "edges": {
+    "n_duplicate_directed_edges": 0,
+    "n_edges": 234355,
+    "n_edges_missing_source": 0,
+    "n_edges_missing_target": 0,
+    "n_self_loops": 0,
+    "n_unique_directed_edges": 234355,
+    "n_unresolved_edges": 0
+  },
+  "feature_group_sizes": {
+    "aggregated": 72,
+    "local_excluding_time_step": 93,
+    "publisher_flagged_future_address": 72,
+    "publisher_flagged_future_forward": 36,
+    "time_step": 1
+  },
+  "feature_groups_resolved": true,
+  "feature_names_head": [
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6"
+  ],
+  "missing_feature_cells": 0,
+  "missing_time_steps": [],
+  "n_columns_with_missing": 0,
+  "n_constant_columns_full_table": 0,
+  "n_feature_columns": 165,
+  "n_nodes": 203769,
+  "n_time_steps": 49,
+  "published_comparison": {
+    "edges": {
+      "observed": 234355,
+      "published": 234355
+    },
+    "illicit": {
+      "observed": 4545,
+      "published": 4545
+    },
+    "licit": {
+      "observed": 42019,
+      "published": 42019
+    },
+    "model_features": {
+      "observed": 165,
+      "published_excluding_time_step": 165
+    },
+    "nodes": {
+      "observed": 203769,
+      "published": 203769
+    }
+  },
+  "published_count_match": true,
+  "publisher_feature_caveat": "Elliptic's dataset page (known issues updated 9 December 2026) reports that address features f23\u2013f94 summarise address history through dataset construction in 2019, and forward-neighbour features f131\u2013f166 summarise later spending of outputs. Both can include information from after the transaction. Results that use the full published feature set are an upper bound on real-time detection, which is also how the 2019 paper used the data. This project keeps that default feature set and excludes only the transaction id, the label, and time_step.",
+  "time_step_max": 49,
+  "time_step_min": 1
+}
